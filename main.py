@@ -1,24 +1,23 @@
 #!/usr/bin/env python3
-"""Bathroom mirror note one-liner, version 1.
+"""Bathroom mirror note one-liner, version 2.
 
 Writes exactly one mirror-note line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 1 is the system-artifact angle: the note is a performance
-review taped where the reviewee cannot dodge it, with two scores
-that settle against each other and a third item left pending.
+Version 2 is the split-the-estate angle: the note opens roommate
+buyout negotiations, pricing the good towel and one 2 a.m. secret
+into the same settlement.
 
-The bureaucracy is the joke's engine, not decoration: a 2/10 for
-punctuality against a 9/10 for shower singing tells the reader who
-lives here, and "pending investigation" leaves the one charge that
-matters to the household formally open. No stock encouragement,
-no mirror complaining about its lot; a form, filled in, stuck up.
+The list does the work in three beats: cash first, then the towel
+every household silently ranks, then the non-disclosure clause
+that reveals the writer was present at 2 a.m. and has been keeping
+the receipt. A note is exactly where such terms get posted.
 """
 
 import os
 import sys
 
-ENTRY = 'Performance review: punctuality 2/10, shower singing 9/10, leaving the seat as found: pending investigation.'
+ENTRY = 'Roommate buyout: $40, the good towel, and you never tell anyone about the 2 a.m. face-mask incident.'
 
 STOCK_PHRASES = (
     "you look great",
