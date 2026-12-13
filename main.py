@@ -1,22 +1,25 @@
 #!/usr/bin/env python3
-"""Bathroom mirror note one-liner, version 4.
+"""Bathroom mirror note one-liner, version 5 (final).
 
 Writes exactly one mirror-note line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 4 is the numbers-settle angle: one bathroom, four adults,
-and a forty-minute rinse that breaks the household arithmetic.
+The final pick is the family-witness angle: a note to Dad reporting
+the household vote on his 6 a.m. shower singing, with the
+showerhead as his only fan and Mom's pillow as the abstention.
 
-Three numbers are the whole indictment, and the quoted "quick
-rinse" is the defendant's own wording entered as evidence. The
-tag then spends the arithmetic twice: math leaves the building
-as a figure of speech, and Dad leaves it as a fact.
+It is the most note-native of the five: addressed to one person,
+posted where he will find it mid-routine, and carrying two
+separators at once, a named witness set (the showerhead for, the
+household against, Mom formally abstaining) and a vote count the
+reader can settle. The pillow on the couch is the consequence
+that makes the tally real instead of decorative.
 """
 
 import os
 import sys
 
-ENTRY = 'We have 1 bathroom, 4 adults, and your 40-minute "quick rinse." Math has left the building; so has Dad.'
+ENTRY = 'Dad, your 6 a.m. singing has one fan: the showerhead. The rest of us voted 3 to 1, and Mom abstained by moving her pillow to the couch.'
 
 STOCK_PHRASES = (
     "you look great",
