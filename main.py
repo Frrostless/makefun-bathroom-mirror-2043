@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
-"""Bathroom mirror note one-liner, version 2.
+"""Bathroom mirror note one-liner, version 3.
 
 Writes exactly one mirror-note line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 2 is the split-the-estate angle: the note opens roommate
-buyout negotiations, pricing the good towel and one 2 a.m. secret
-into the same settlement.
+Version 3 is the artifact-ratchet angle: the note itself reports
+its own survival record and warns the next hand that reaches for it.
 
-The list does the work in three beats: cash first, then the towel
-every household silently ranks, then the non-disclosure clause
-that reveals the writer was present at 2 a.m. and has been keeping
-the receipt. A note is exactly where such terms get posted.
+Two relationships and one landlord is a tenure no sticky note
+should have, and the count makes the threat in the second sentence
+a matter of record rather than bluster: everything that tried to
+outlast this note is gone, so peeling it joins a losing list.
 """
 
 import os
 import sys
 
-ENTRY = 'Roommate buyout: $40, the good towel, and you never tell anyone about the 2 a.m. face-mask incident.'
+ENTRY = 'This sticky note has outlasted 2 relationships and 1 landlord. Peel it off and you are next.'
 
 STOCK_PHRASES = (
     "you look great",
