@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
-"""Bathroom mirror note one-liner, version 3.
+"""Bathroom mirror note one-liner, version 4.
 
 Writes exactly one mirror-note line to entry.txt in the output
 directory ($MAKEFUN_OUTPUT_DIR, default /output).
 
-Version 3 is the artifact-ratchet angle: the note itself reports
-its own survival record and warns the next hand that reaches for it.
+Version 4 is the numbers-settle angle: one bathroom, four adults,
+and a forty-minute rinse that breaks the household arithmetic.
 
-Two relationships and one landlord is a tenure no sticky note
-should have, and the count makes the threat in the second sentence
-a matter of record rather than bluster: everything that tried to
-outlast this note is gone, so peeling it joins a losing list.
+Three numbers are the whole indictment, and the quoted "quick
+rinse" is the defendant's own wording entered as evidence. The
+tag then spends the arithmetic twice: math leaves the building
+as a figure of speech, and Dad leaves it as a fact.
 """
 
 import os
 import sys
 
-ENTRY = 'This sticky note has outlasted 2 relationships and 1 landlord. Peel it off and you are next.'
+ENTRY = 'We have 1 bathroom, 4 adults, and your 40-minute "quick rinse." Math has left the building; so has Dad.'
 
 STOCK_PHRASES = (
     "you look great",
